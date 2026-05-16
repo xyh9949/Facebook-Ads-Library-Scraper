@@ -1,0 +1,6 @@
+node_modules/
+.chrome-profile/
+dist/
+output/
+test-results/
+playwright-report/
